@@ -1,43 +1,31 @@
 [
   {
     "title": "Nithin",
-    "description": "Currently at IACG, Hyderabad, India.\nBuilding apps, games, system tools, and intelligent systems.\nUnity · Godot · React Native · MERN · Low-level C · WebRTC · ML",
+    "description": "Currently at IACG, Hyderabad, India.\nBuilding games, game backends, and system tools.\nUnity · Godot · C# · C++ · WebRTC",
     "icon": "/portfo/svg/ben.svg",
     "branch": [
       {
         "title": "IACG, Hyderabad (Current)",
-        "description": "Full Stack Developer — Building production web & app solutions.",
+        "description": "Full Stack Developer — Building the backend for MindGymm, a brain-training platform with 77+ cognitive games.",
         "icon": "/portfo/svg/company.svg"
       },
       {
         "title": "Linux & Systems",
         "description": "Comfortable in Linux environments.\nTerminal-based workflows, system-level problem solving.",
         "icon": "/portfo/svg/linux.svg"
-      },
-      {
-        "title": "no-name(RBNC)",
-        "description": "RBNC is a from-scratch rollback netcode featuring state rollback, frame prediction, and input validation",
-        "icon": "/portfo/svg/physics.svg",
-        "link": "https://github.com/Nithin-3/rbnc",
-        "linkTitle": "GitHub"
-      },
-      {
-        "title": "Physics Engine Learning",
-        "description": "Building a physics engine from scratch — collisions, forces, gravity, core game mechanics.",
-        "icon": "/portfo/svg/physics.svg"
       }
     ]
   },
 
   {
     "title": "Game Development",
-    "description": "2D and 3D games using Unity and Godot — \nAlso building a custom physics engine from scratch.",
+    "description": "2D and 3D games using Unity and Godot — \nI build the game mechanics and game logic in every game.",
     "icon": "/portfo/svg/game-dev.svg",
     "priority": true,
     "branch": [
       {
         "title": "AntiBio Game",
-        "description": "Award-winning Godot game educating players on antibiotic resistance.",
+        "description": "Spatial Prize winner, 2023.\nGodot game educating players on antibiotic resistance.",
         "icon": "/portfo/svg/antibio.svg"
       },
       {
@@ -51,97 +39,37 @@
         "icon": "/portfo/svg/shutter.svg"
       },
       {
-        "title": "Custom Physics Engine",
-        "description": "Personal engine exploring collision detection, gravity, and core game mechanics.",
-        "icon": "/portfo/svg/physics.svg"
-      }
-    ]
-  },
-
-  {
-    "title": "App Development",
-    "description": "Cross-platform mobile apps with React Native and Expo — focused on privacy, speed, and clean UX.",
-    "icon": "/portfo/svg/app-dev.svg",
-    "branch": [
+        "title": "project-FOW",
+        "description": "2D top-down game prototype in TypeScript.\nFog of war with shadow casting · NavMesh · A* pathfinding · Quadtree · Procedural caves.",
+        "icon": "/portfo/svg/game.svg",
+        "link": "https://nithin-3.github.io/project-FOW/",
+        "linkTitle": "Play"
+      },
       {
-        "title": "PandaDoc",
-        "description": "Privacy-first anonymous chat app.\nWebRTC video/audio · No server data · Disguised as a document reader · UID-only identity.",
-        "icon": "/portfo/svg/chat-app.svg",
-        "link": "https://github.com/Nithin-3/pandaDoc",
+        "title": "RBNC",
+        "description": "From-scratch rollback netcode featuring state rollback, frame prediction, and input validation.\nSDL3 · curl · WebSockets",
+        "icon": "/portfo/svg/physics.svg",
+        "link": "https://github.com/Nithin-3/rbnc",
         "linkTitle": "GitHub"
       },
       {
-        "title": "PdFview",
-        "description": "PDF manager with swipe navigation, dynamic theming, and storage permission handling.",
-        "icon": "/portfo/svg/pdfview.svg",
-        "link": "https://github.com/Nithin-3/PdFview",
-        "linkTitle": "GitHub"
-      },
-      {
-        "title": "Civil Engineering Tools",
-        "description": "Mobile app for site attendance, material stock, employee logs, and site progress reporting.",
-        "icon": "/portfo/svg/civil.svg"
-      }
-    ]
-  },
-
-  {
-    "title": "Web Development",
-    "description": "Full-stack MERN applications — real-time, scalable, and ML-integrated.",
-    "icon": "/portfo/svg/web-dev.svg",
-    "branch": [
-      {
-        "title": "t2t – Omegle Clone",
-        "description": "Real-time video/text web app built with React and WebRTC.",
-        "icon": "/portfo/svg/omagale.svg",
-        "link": "https://github.com/Nithin-3/t2t",
-        "linkTitle": "GitHub"
-      },
-      {
-        "title": "Checker – Staff Availability Tool",
-        "description": "ML face recognition · Captures every 15min · ffmpeg compression · Cloud backend.\nIntegrated with Civil Engineering Tools app.",
-        "icon": "/portfo/svg/checker.svg",
-        "link": "https://github.com/HITMAN-AK/private_checker/",
-        "linkTitle": "GitHub"
-      }
-    ]
-  },
-
-  {
-    "title": "AI / ML",
-    "description": "B.Tech in Artificial Intelligence & Machine Learning.\nHands-on experience with CNN models, NLP, and intelligent systems.",
-    "icon": "/portfo/svg/ai-ml.svg",
-    "branch": [
-      {
-        "title": "PDF Summary System",
-        "description": "AI system that summarizes PDFs and supports content queries using NLP techniques.",
-        "icon": "/portfo/svg/summary.svg"
-      },
-      {
-        "title": "Checker – Face Recognition",
-        "description": "CNN-based model capturing images every 15 minutes, processed on a cloud backend.",
-        "icon": "/portfo/svg/checker.svg"
+        "title": "Reimagine IGDC",
+        "description": "3-day national game hackathon, 2024.\nBuilt a game prototype.",
+        "icon": "/portfo/svg/game-dev.svg"
       }
     ]
   },
 
   {
     "title": "Linux Tools",
-    "description": "Lightweight C utilities for Wayland desktops — no external dependencies.",
+    "description": "Lightweight C utilities for Wayland desktops.",
     "icon": "/portfo/svg/linux.svg",
     "branch": [
       {
-        "title": "Echo-Meter",
-        "description": "OSD controller for brightness, volume, and microphone.\nPure C · No external deps · Great for tiling WMs.",
+        "title": "ozhium-ollium",
+        "description": "Linux OSD daemon in C for brightness, volume, battery, network, and Bluetooth.\nGTK4 overlay on Wayland · inotify · netlink · udev · PulseAudio · No root needed.",
         "icon": "/portfo/svg/echo.svg",
-        "link": "https://github.com/Nithin-3/echo-meter",
-        "linkTitle": "GitHub"
-      },
-      {
-        "title": "shell-shript",
-        "description": "Reverse shell demonstrating RAT capabilities using raw sockets.\nRemote access over networks.",
-        "icon": "/portfo/svg/terminal.svg",
-        "link": "https://github.com/Nithin-3/Shell-Shript",
+        "link": "https://github.com/Nithin-3/ozhium-ollium",
         "linkTitle": "GitHub"
       }
     ]
@@ -154,12 +82,12 @@
     "branch": [
       {
         "title": "Languages",
-        "description": "JavaScript / TypeScript\nC, C++, Java",
+        "description": "C#, C++, C, GDScript\nJava\nJavaScript / TypeScript",
         "icon": "/portfo/svg/code.svg"
       },
       {
         "title": "Frameworks",
-        "description": "React, React Native\nNode.js, Express.js\nSpring Boot",
+        "description": "Node.js, Express.js\nSpring Boot",
         "icon": "/portfo/svg/framework.svg"
       },
       {
@@ -174,7 +102,7 @@
       },
       {
         "title": "Specializations",
-        "description": "Machine Learning\nLinux & system tools\nSteganography",
+        "description": "Gameplay programming · Game mechanics\nPathfinding (A*) · NavMesh · Procedural generation\nRollback netcode · WebSockets · WebRTC\nLinux & system tools",
         "icon": "/portfo/svg/tools.svg"
       }
     ]
@@ -200,12 +128,22 @@
     "branch": [
       {
         "title": "Full Stack Developer",
-        "description": "IACG, Hyderabad — Current",
+        "description": "IACG, Hyderabad — Jan 2026 – Present",
         "icon": "/portfo/svg/company.svg"
       },
       {
-        "title": "Web & App Development Intern",
-        "description": "Sri Rhaj Builders (02/2024 – 04/2024)\nCompany portfolio website + site management mobile app with attendance tracking and real-time stock updates.",
+        "title": "MindGymm Backend",
+        "description": "Designed and built the backend APIs for a brain-training platform supporting 77+ cognitive games.\nAuthentication · security · validation · rate limiting · caching · worker queue · atomic API handlers.",
+        "icon": "/portfo/svg/company.svg"
+      },
+      {
+        "title": "Secure postMessage Bridge",
+        "description": "Shares authentication with games hosted on other domains inside iframes.",
+        "icon": "/portfo/svg/company.svg"
+      },
+      {
+        "title": "Player Stats & Developer Page",
+        "description": "Player statistics calculation and a daily game suggestion feature.\nDeveloper page to test games before production, view logs and API docs, test APIs, and delete specific cache.",
         "icon": "/portfo/svg/company.svg"
       }
     ]

@@ -14,7 +14,7 @@
 			},
 			{
 				"type": "img",
-				"head": "stickman fantasm rum - unity engine",
+				"head": "stickman fantasum run - unity engine",
 				"source": [
 					"/portfo/galven/stickman0.jpg",
 					"/portfo/galven/stickman1.jpg",
@@ -61,59 +61,14 @@
         "list": [
             {
                 "type": "img",
-                "head": "Winner of the Spatial Prize for a public health game about super bacteria",
+                "head": "Winner of the Spatial Prize (2023) for a public health game about superbacteria",
                 "source": "/portfo/galven/antibio.jpg"
             },
             {
                 "type": "img",
-                "head": "Took part in Reimagine IGDC, a 3-day national game hackathon, creating a game prototype",
+                "head": "Took part in Reimagine IGDC (2024), a 3-day national game hackathon, creating a game prototype",
                 "source": "/portfo/galven/reimagine.jpg"
             }
 	]
-    },
-    {
-        "cat": "app",
-        "list": [
-            {
-                "type": "vid",
-                "head": "pandaDoc",
-                "source": "/portfo/galven/pandaDoc.mp4"
-            },
-            {
-                "type": "img",
-                "head": "PdFview",
-                "source": [
-                    "https://raw.githubusercontent.com/Nithin-3/PdFview/main/assets/Screenshot_20251129_100533_PdFview.jpg",
-                    "https://raw.githubusercontent.com/Nithin-3/PdFview/main/assets/Screenshot_20251129_100636_PdFview.jpg",
-                    "https://raw.githubusercontent.com/Nithin-3/PdFview/main/assets/Screenshot_20251129_100652_PdFview.jpg"
-                ]
-            }
-        ]
-    },
-    {
-        "cat": "web",
-        "list": [
-            {
-                "type": "vid",
-                "head": "t2t",
-                "source": "/portfo/galven/t2t.mp4"
-            },
-            {
-                "type": "vid",
-                "head": "checker",
-                "source": "https://nithin-3.github.io/port/video/oa.mp4"
-            }
-        ]
-    },
-    {
-        "cat": "linux tools",
-        "list": [
-            {
-                "type": "vid",
-                "head": "Lightweight OSD and control utility for volume, brightness, and mic level; written in C for tiling window manager",
-                "source": "/portfo/galven/echo-meter.mp4"
-            }
-        ]
     }
 ]
-
